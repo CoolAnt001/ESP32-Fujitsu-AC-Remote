@@ -4,9 +4,13 @@ A DIY infrared remote controller built using an ESP32, SSD1306 OLED display, and
 
 The controller sends Fujitsu AC commands using the `ARRAH2E` protocol through the [IRremoteESP8266](https://github.com/crankyoldgit/IRremoteESP8266) library.
 
-![Circuit Diagram](circuit.svg)
+![Circuit Diagram](circuit-pictorial.svg)
 
-> **Interactive Circuit:** Open `index.html` to explore the circuit diagram. Alternatively, enable GitHub Pages to host it online.
+> **Interactive Circuit:** Open `index.html` to explore a clickable schematic version (`circuit.svg`). Enable GitHub Pages to host it online.
+
+## Reference Design
+
+![Original reference diagram](Remote.jpg)
 
 ## Features
 
@@ -109,6 +113,8 @@ ESP32-Fujitsu-AC-Remote/
 ├── src/
 │   └── main.cpp
 │
+├── circuit-pictorial.svg
+├── circuit-pictorial.png
 ├── circuit.svg
 ├── index.html
 ├── platformio.ini
