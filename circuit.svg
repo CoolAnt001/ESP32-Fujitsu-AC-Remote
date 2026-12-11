@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" font-family="Segoe UI, Helvetica, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest"><rect width="1000" height="700" fill="#fff"/>
+<rect x="400" y="70" width="160" height="520" rx="10" fill="#eceff1" stroke="#455a64" stroke-width="2.5"/>
+<text x="480" y="95" font-size="15" text-anchor="middle" font-weight="700" fill="#222">ESP32 DevKit</text>
+<rect x="458" y="578" width="44" height="12" rx="2" fill="#90a4ae"/>
+<text x="480" y="572" font-size="10" text-anchor="middle" font-weight="400" fill="#546e7a">USB</text>
+<g class="net" data-net="3V3" data-ref="3V3"><circle cx="400" cy="120" r="5" fill="#fff" stroke="#d32f2f" stroke-width="2.2"/></g>
+<text x="412" y="124" font-size="12" text-anchor="start" font-weight="600" fill="#222">3V3</text>
+<g class="net" data-net="SDA" data-ref="SDA"><circle cx="400" cy="170" r="5" fill="#fff" stroke="#1565c0" stroke-width="2.2"/></g>
+<text x="412" y="174" font-size="12" text-anchor="start" font-weight="600" fill="#222">GPIO21</text>
+<g class="net" data-net="SCL" data-ref="SCL"><circle cx="400" cy="220" r="5" fill="#fff" stroke="#2e7d32" stroke-width="2.2"/></g>
+<text x="412" y="224" font-size="12" text-anchor="start" font-weight="600" fill="#222">GPIO22</text>
+<g class="net" data-net="GND" data-ref="GND"><circle cx="400" cy="270" r="5" fill="#fff" stroke="#37474f" stroke-width="2.2"/></g>
+<text x="412" y="274" font-size="12" text-anchor="start" font-weight="600" fill="#222">GND</text>
+<g class="net" data-net="5V" data-ref="5V"><circle cx="400" cy="330" r="5" fill="#fff" stroke="#ad1457" stroke-width="2.2"/></g>
+<text x="412" y="334" font-size="12" text-anchor="start" font-weight="600" fill="#222">VIN (5V)</text>
+<g class="net" data-net="IR" data-ref="IR"><circle cx="400" cy="510" r="5" fill="#fff" stroke="#ef6c00" stroke-width="2.2"/></g>
+<text x="412" y="514" font-size="12" text-anchor="start" font-weight="600" fill="#222">GPIO23</text>
+<g class="net" data-net="GND" data-ref="GND"><circle cx="400" cy="560" r="5" fill="#fff" stroke="#37474f" stroke-width="2.2"/></g>
+<text x="412" y="564" font-size="12" text-anchor="start" font-weight="600" fill="#222">GND</text>
+<g class="net" data-net="BTN" data-ref="SW1"><circle cx="560" cy="120" r="5" fill="#fff" stroke="#6a1b9a" stroke-width="2.2"/></g>
+<text x="548" y="124" font-size="12" text-anchor="end" font-weight="600" fill="#222">GPIO18</text>
+<g class="net" data-net="BTN" data-ref="SW2"><circle cx="560" cy="190" r="5" fill="#fff" stroke="#6a1b9a" stroke-width="2.2"/></g>
+<text x="548" y="194" font-size="12" text-anchor="end" font-weight="600" fill="#222">GPIO19</text>
+<g class="net" data-net="BTN" data-ref="SW3"><circle cx="560" cy="260" r="5" fill="#fff" stroke="#6a1b9a" stroke-width="2.2"/></g>
+<text x="548" y="264" font-size="12" text-anchor="end" font-weight="600" fill="#222">GPIO14</text>
+<g class="net" data-net="BTN" data-ref="SW4"><circle cx="560" cy="330" r="5" fill="#fff" stroke="#6a1b9a" stroke-width="2.2"/></g>
+<text x="548" y="334" font-size="12" text-anchor="end" font-weight="600" fill="#222">GPIO26</text>
+<g class="net" data-net="BTN" data-ref="SW5"><circle cx="560" cy="400" r="5" fill="#fff" stroke="#6a1b9a" stroke-width="2.2"/></g>
+<text x="548" y="404" font-size="12" text-anchor="end" font-weight="600" fill="#222">GPIO27</text>
+<g class="net" data-net="GND" data-ref="GND"><circle cx="560" cy="480" r="5" fill="#fff" stroke="#37474f" stroke-width="2.2"/></g>
+<text x="548" y="484" font-size="12" text-anchor="end" font-weight="600" fill="#222">GND</text>
+<rect x="70" y="90" width="180" height="200" rx="8" fill="#e3f2fd" stroke="#1565c0" stroke-width="2.5"/>
+<text x="160" y="112" font-size="14" text-anchor="middle" font-weight="700" fill="#222">SSD1306 OLED</text>
+<text x="160" y="130" font-size="11" text-anchor="middle" font-weight="400" fill="#37474f">128×64 · I²C 0x3C</text>
+<g class="net" data-net="3V3" data-ref="3V3"><circle cx="250" cy="120" r="5" fill="#fff" stroke="#d32f2f" stroke-width="2.2"/></g>
+<text x="238" y="124" font-size="12" text-anchor="end" font-weight="600" fill="#222">VCC</text>
+<g class="net" data-net="SDA" data-ref="SDA"><circle cx="250" cy="170" r="5" fill="#fff" stroke="#1565c0" stroke-width="2.2"/></g>
+<text x="238" y="174" font-size="12" text-anchor="end" font-weight="600" fill="#222">SDA</text>
+<g class="net" data-net="SCL" data-ref="SCL"><circle cx="250" cy="220" r="5" fill="#fff" stroke="#2e7d32" stroke-width="2.2"/></g>
+<text x="238" y="224" font-size="12" text-anchor="end" font-weight="600" fill="#222">SCL</text>
+<g class="net" data-net="GND" data-ref="GND"><circle cx="250" cy="270" r="5" fill="#fff" stroke="#37474f" stroke-width="2.2"/></g>
+<text x="238" y="274" font-size="12" text-anchor="end" font-weight="600" fill="#222">GND</text>
+<g class="net" data-net="3V3" data-ref="3V3"><path d="M250,120 L400,120" fill="none" stroke="#d32f2f" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="325" y="112" font-size="12" font-weight="600" fill="#d32f2f" text-anchor="middle">3.3V</text>
+</g>
+<g class="net" data-net="SDA" data-ref="SDA"><path d="M250,170 L400,170" fill="none" stroke="#1565c0" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="325" y="162" font-size="12" font-weight="600" fill="#1565c0" text-anchor="middle">SDA</text>
+</g>
+<g class="net" data-net="SCL" data-ref="SCL"><path d="M250,220 L400,220" fill="none" stroke="#2e7d32" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="325" y="212" font-size="12" font-weight="600" fill="#2e7d32" text-anchor="middle">SCL</text>
+</g>
+<g class="net" data-net="GND" data-ref="GND"><path d="M250,270 L400,270" fill="none" stroke="#37474f" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="325" y="262" font-size="12" font-weight="600" fill="#37474f" text-anchor="middle">GND</text>
+</g>
+<rect x="60" y="305" width="240" height="280" rx="10" fill="#fff8f0" stroke="#ef6c00" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="180" y="324" font-size="13" text-anchor="middle" font-weight="700" fill="#ef6c00">IR transmitter driver</text>
+<g class="net" data-net="5V" data-ref="5V"><path d="M400,330 L130,330 L130,350" fill="none" stroke="#ad1457" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="345" y="322" font-size="12" font-weight="600" fill="#ad1457" text-anchor="middle">5V</text>
+</g>
+<g class="net" data-net="5V" data-ref="R2"><rect x="122" y="350" width="16" height="44" fill="#fff" stroke="#ad1457" stroke-width="2.2"/></g>
+<text x="148" y="368" font-size="12" text-anchor="start" font-weight="700" fill="#ad1457">R2</text>
+<text x="148" y="383" font-size="11" text-anchor="start" font-weight="400" fill="#555">LED resistor</text>
+<g class="net" data-net="IR" data-ref="IR"><path d="M130,394 L130,420" fill="none" stroke="#ef6c00" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g class="net" data-net="IR" data-ref="LED"><polygon points="118,420 142,420 130,448" fill="#ffe0b2" stroke="#ef6c00" stroke-width="2.2" stroke-linejoin="round"/><line x1="116" y1="448" x2="144" y2="448" stroke="#ef6c00" stroke-width="2.6"/><path d="M146,432 L160,420 M160,420 L154,421 M160,420 L159,426 M152,442 L166,430 M166,430 L160,431 M166,430 L165,436" stroke="#ef6c00" stroke-width="1.8" fill="none" stroke-linecap="round"/></g>
+<text x="172" y="443" font-size="12" text-anchor="start" font-weight="700" fill="#ef6c00">IR LED 940 nm</text>
+<text x="112" y="430" font-size="10" text-anchor="end" font-weight="600" fill="#777">A</text>
+<text x="112" y="452" font-size="10" text-anchor="end" font-weight="600" fill="#777">K</text>
+<g class="net" data-net="IR" data-ref="Q1"><circle cx="138" cy="510" r="24" fill="#fff" stroke="#ef6c00" stroke-width="2"/><line x1="146" y1="498" x2="146" y2="522" stroke="#ef6c00" stroke-width="3.4"/></g>
+<g class="net" data-net="IR" data-ref="IR"><path d="M130,448 L130,492 L146,504" fill="none" stroke="#ef6c00" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g class="net" data-net="GND" data-ref="GND"><path d="M146,516 L130,528 L130,560 L400,560" fill="none" stroke="#37474f" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="265" y="552" font-size="12" font-weight="600" fill="#37474f" text-anchor="middle">GND</text>
+</g>
+<polygon points="131,527 142,525.4 136.4,517.6" fill="#37474f"/>
+<g class="net" data-net="IR" data-ref="IR"><path d="M400,510 L265,510" fill="none" stroke="#ef6c00" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="335" y="502" font-size="12" font-weight="600" fill="#ef6c00" text-anchor="middle">GPIO23</text>
+</g>
+<g class="net" data-net="IR" data-ref="R1"><rect x="215" y="502" width="50" height="16" fill="#fff" stroke="#ef6c00" stroke-width="2.2"/></g>
+<text x="240" y="494" font-size="12" text-anchor="middle" font-weight="700" fill="#ef6c00">R1 1kΩ</text>
+<g class="net" data-net="IR" data-ref="IR"><path d="M215,510 L146,510" fill="none" stroke="#ef6c00" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="86" y="506" font-size="12" text-anchor="middle" font-weight="700" fill="#ef6c00">Q1</text>
+<text x="86" y="520" font-size="11" text-anchor="middle" font-weight="400" fill="#555">2N2222</text>
+<text x="120" y="490" font-size="10" text-anchor="end" font-weight="600" fill="#777">C</text>
+<text x="126" y="544" font-size="10" text-anchor="end" font-weight="600" fill="#777">E</text>
+<text x="168" y="526" font-size="10" text-anchor="start" font-weight="600" fill="#777">B</text>
+<g class="net" data-net="BTN" data-ref="BTN"><path d="M560,120 L700,120" fill="none" stroke="#6a1b9a" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g class="net" data-net="BTN" data-ref="SW1"><circle cx="700" cy="120" r="4" fill="#6a1b9a"/><line x1="700" y1="120" x2="772" y2="106" stroke="#6a1b9a" stroke-width="2.6" stroke-linecap="round"/><circle cx="780" cy="120" r="4" fill="#6a1b9a"/></g>
+<g class="net" data-net="GND" data-ref="GND"><path d="M780,120 L930,120" fill="none" stroke="#37474f" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="740" y="96" font-size="12" text-anchor="middle" font-weight="700" fill="#6a1b9a">POWER <tspan font-weight="400" fill="#555">(SW1)</tspan></text>
+<g class="net" data-net="BTN" data-ref="BTN"><path d="M560,190 L700,190" fill="none" stroke="#6a1b9a" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g class="net" data-net="BTN" data-ref="SW2"><circle cx="700" cy="190" r="4" fill="#6a1b9a"/><line x1="700" y1="190" x2="772" y2="176" stroke="#6a1b9a" stroke-width="2.6" stroke-linecap="round"/><circle cx="780" cy="190" r="4" fill="#6a1b9a"/></g>
+<g class="net" data-net="GND" data-ref="GND"><path d="M780,190 L930,190" fill="none" stroke="#37474f" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="740" y="166" font-size="12" text-anchor="middle" font-weight="700" fill="#6a1b9a">FAN <tspan font-weight="400" fill="#555">(SW2)</tspan></text>
+<g class="net" data-net="BTN" data-ref="BTN"><path d="M560,260 L700,260" fill="none" stroke="#6a1b9a" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g class="net" data-net="BTN" data-ref="SW3"><circle cx="700" cy="260" r="4" fill="#6a1b9a"/><line x1="700" y1="260" x2="772" y2="246" stroke="#6a1b9a" stroke-width="2.6" stroke-linecap="round"/><circle cx="780" cy="260" r="4" fill="#6a1b9a"/></g>
+<g class="net" data-net="GND" data-ref="GND"><path d="M780,260 L930,260" fill="none" stroke="#37474f" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="740" y="236" font-size="12" text-anchor="middle" font-weight="700" fill="#6a1b9a">SWING <tspan font-weight="400" fill="#555">(SW3)</tspan></text>
+<g class="net" data-net="BTN" data-ref="BTN"><path d="M560,330 L700,330" fill="none" stroke="#6a1b9a" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g class="net" data-net="BTN" data-ref="SW4"><circle cx="700" cy="330" r="4" fill="#6a1b9a"/><line x1="700" y1="330" x2="772" y2="316" stroke="#6a1b9a" stroke-width="2.6" stroke-linecap="round"/><circle cx="780" cy="330" r="4" fill="#6a1b9a"/></g>
+<g class="net" data-net="GND" data-ref="GND"><path d="M780,330 L930,330" fill="none" stroke="#37474f" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="740" y="306" font-size="12" text-anchor="middle" font-weight="700" fill="#6a1b9a">TEMP + <tspan font-weight="400" fill="#555">(SW4)</tspan></text>
+<g class="net" data-net="BTN" data-ref="BTN"><path d="M560,400 L700,400" fill="none" stroke="#6a1b9a" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g class="net" data-net="BTN" data-ref="SW5"><circle cx="700" cy="400" r="4" fill="#6a1b9a"/><line x1="700" y1="400" x2="772" y2="386" stroke="#6a1b9a" stroke-width="2.6" stroke-linecap="round"/><circle cx="780" cy="400" r="4" fill="#6a1b9a"/></g>
+<g class="net" data-net="GND" data-ref="GND"><path d="M780,400 L930,400" fill="none" stroke="#37474f" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="740" y="376" font-size="12" text-anchor="middle" font-weight="700" fill="#6a1b9a">TEMP − <tspan font-weight="400" fill="#555">(SW5)</tspan></text>
+<g class="net" data-net="GND" data-ref="GND"><path d="M930,120 L930,480 L560,480" fill="none" stroke="#37474f" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g class="net" data-net="GND" data-ref="GND"><path d="M930,480 v10 M916,490 h28 M921,496 h18 M926,502 h8" stroke="#37474f" stroke-width="2.4" fill="none" stroke-linecap="round"/></g>
+<text x="940" y="520" font-size="11" text-anchor="middle" font-weight="600" fill="#37474f">GND bus</text>
+<text x="500" y="36" font-size="22" text-anchor="middle" font-weight="700" fill="#222">ESP32 IR Remote for Fujitsu AC</text>
+<text x="500" y="58" font-size="13" text-anchor="middle" font-weight="400" fill="#546e7a">ESP32 · SSD1306 OLED · IR LED + 2N2222 driver · 5 push buttons</text>
+<g class="legend" data-net="3V3"><rect x="70" y="636" width="22" height="5" rx="2" fill="#d32f2f"/>
+<text x="100" y="643" font-size="12" fill="#333">3.3V</text></g>
+<g class="legend" data-net="5V"><rect x="198" y="636" width="22" height="5" rx="2" fill="#ad1457"/>
+<text x="228" y="643" font-size="12" fill="#333">5V (VIN)</text></g>
+<g class="legend" data-net="GND"><rect x="326" y="636" width="22" height="5" rx="2" fill="#37474f"/>
+<text x="356" y="643" font-size="12" fill="#333">GND</text></g>
+<g class="legend" data-net="SDA"><rect x="454" y="636" width="22" height="5" rx="2" fill="#1565c0"/>
+<text x="484" y="643" font-size="12" fill="#333">I²C SDA</text></g>
+<g class="legend" data-net="SCL"><rect x="582" y="636" width="22" height="5" rx="2" fill="#2e7d32"/>
+<text x="612" y="643" font-size="12" fill="#333">I²C SCL</text></g>
+<g class="legend" data-net="IR"><rect x="710" y="636" width="22" height="5" rx="2" fill="#ef6c00"/>
+<text x="740" y="643" font-size="12" fill="#333">IR drive</text></g>
+<g class="legend" data-net="BTN"><rect x="838" y="636" width="22" height="5" rx="2" fill="#6a1b9a"/>
+<text x="868" y="643" font-size="12" fill="#333">Buttons</text></g>
+<text x="70" y="676" font-size="11" text-anchor="start" font-weight="400" fill="#546e7a">Buttons: one leg to GPIO, other to GND (internal pull-ups). Verify 2N2222 pinout (E-B-C order varies by package). Join all grounds.</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo3MGU5YzU2NC05MGE5LTQxY2EtOGI4OS03ZWE5NTc1YTE5N2YAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaK7S0WK2byq6ZbqyNTWfsesAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDplYjZkMzhhMi03YWE4LTRmNjUtOGJhYi04OWJkYzI1MzAwNjNscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoeBXZ6ByEYD5uISzoPxkArwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggnEDaPr4PpaWikIBGhQNpYfuuCmo3XQAh4XJQaTOMESekZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaIy20ptt3H82jwj1pY8EDdMAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIEFjllAGH0a0xp341sZi4f3L1EENLCUZdTPDczYS6mFvZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTz0Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjcwZTljNTY0LTkwYTktNDFjYS04Yjg5LTdlYTk1NzVhMTk3Zi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjRmZTFlOWY2LTVjMmYtNGQyNy05MzZmLTk2OTY5MDYwYzE1ZnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCcQNo+vg+lpaKQgEaFA2lh+64KajddACHhclBpM4wRJ6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggWUetPkqi/izecuVXiZrCMDkcMEdTpv1yuiQduxK09ZGiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggcSsC6Hl7gQMmRQ7DNC+NRo6DsSFL1Pq8MLqOuURBz1N0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQPR6MVh9FjP8tljJtB56v+WGhrUCrjmXenj4cx0YQNHCr904HN8FoxVOs/MuvnBPz7CeL5buylOMvZv1lZmOp/M=</c2pa:manifest></metadata></svg>
