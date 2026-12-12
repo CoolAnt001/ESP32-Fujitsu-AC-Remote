@@ -6,7 +6,7 @@ The controller sends Fujitsu AC commands using the `ARRAH2E` protocol through th
 
 ![Circuit Diagram](circuit-pictorial.svg)
 
-> **Interactive Circuit:** Open `index.html` to explore a clickable schematic version (`circuit.svg`). Enable GitHub Pages to host it online.
+> **Interactive Circuit:** [Open the live diagram](https://coolant001.github.io/ESP32-Fujitsu-AC-Remote/) and hover or tap any wire to highlight its net. (Requires GitHub Pages to be enabled; the source is `index.html`.)
 
 ## Reference Design
 
@@ -74,6 +74,12 @@ The 2-pin IR LED is driven using an NPN transistor to provide higher LED current
 
 **Note:** All grounds must be connected together. Select the LED resistor based on the LED's forward voltage and desired current. Check the transistor pinout before wiring.
 
+## Limitations
+
+- The remote cannot read the AC's real state. It starts at 24°C, Cool mode, OFF on every boot and only sends commands.
+- Swing options (Off, Vertical, Horizontal, Both) follow the Fujitsu protocol. Verify them on your AC model; if it only has up-down swing, set `SWING_STATES` to 2 in `src/main.cpp`.
+- If the OLED is not detected, the remote still works and prints `OLED not found` on the serial monitor.
+
 ## Software Requirements
 
 - Arduino framework
@@ -114,9 +120,8 @@ ESP32-Fujitsu-AC-Remote/
 │   └── main.cpp
 │
 ├── circuit-pictorial.svg
-├── circuit-pictorial.png
-├── circuit.svg
 ├── index.html
+├── Remote.jpg
 ├── platformio.ini
 └── README.md
 ```
