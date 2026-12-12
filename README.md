@@ -1,6 +1,7 @@
 # ESP32 IR Remote for Fujitsu AC
 
 A DIY infrared remote controller built using an ESP32, SSD1306 OLED display, and five physical push buttons.
+(https://coolant001.github.io/ESP32-Fujitsu-AC-Remote/)
 
 The controller sends Fujitsu AC commands using the `ARRAH2E` protocol through the [IRremoteESP8266](https://github.com/crankyoldgit/IRremoteESP8266) library.
 
