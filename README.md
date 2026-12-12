@@ -1,4 +1,4 @@
-# ESP32 IR Remote for Fujitsu AC
+# ESP32 IR Remote for Fujitsu(OGeneral) AC
 
 A DIY infrared remote controller built using an ESP32, SSD1306 OLED display, and five physical push buttons.
 (https://coolant001.github.io/ESP32-Fujitsu-AC-Remote/)
