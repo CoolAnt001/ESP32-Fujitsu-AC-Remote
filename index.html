@@ -391,4 +391,4 @@ document.getElementById('info').textContent=n?INFO[n]:'Hover a wire to see detai
 els.forEach(e=>{e.addEventListener('mouseenter',()=>{if(!lock)show(e.dataset.net)});e.addEventListener('mouseleave',()=>{if(!lock)show(null)});
 e.addEventListener('click',()=>{lock=lock===e.dataset.net?null:e.dataset.net;show(lock)})});
 document.getElementById('reset').onclick=()=>{lock=null;show(null)};
-</script></body></html>
+</script></body></html> 
